@@ -1,0 +1,150 @@
+{
+  "task": "ciber café",
+  "slug": "ciber_cafe",
+  "current_phase": 2,
+  "completed_phases": [
+    -1,
+    1
+  ],
+  "questionnaire": {
+    "business_name": "MKservicios",
+    "business_type": "negocio de ciber cfe computadoras y mas",
+    "target_users": "administrador y empleado",
+    "main_features": "control de impresiones, ofrecer servicios tecnicos y administrativo de gobierno",
+    "payments": "no",
+    "inventory": "si",
+    "admin_panel": "si",
+    "bookings": "no",
+    "preferred_stack": "no importa",
+    "existing_data": "no",
+    "integrations": "whatsApp",
+    "priority": "calidad y bajo costo",
+    "deadline": "si una semana",
+    "additional": "ofrecemos tres tipos de servicios tecnicos remotos, precenciales con diferentes precios, desde instalacion de navegadores, formateo de equipos, respalos, antivirus, etc"
+  },
+  "solution": {},
+  "generated_files": [],
+  "audit_score": 0,
+  "github_url": "",
+  "tokens_used": 0,
+  "provider_used": "",
+  "created_at": 1774388962,
+  "updated_at": 1774391561,
+  "brief": {
+    "original_input": "ciber café",
+    "optimized_task": "Sistema de gestión integral de ciber café, incluyendo control de tiempo, cobro, impresiones, reportes de contabilidad y operaciones.",
+    "project_name": "Cibercafe",
+    "business_description": "Un negocio que ofrece servicios de ciber café a clientes en un entorno de trabajo o en casa, con un sistema eficiente para gestionar el uso del tiempo, cobrar por horas trabajadas y generar reportes de contabilidad.",
+    "explicit_features": [
+      "control de tiempo por PC",
+      "cobro por hora/fracción",
+      "impresiones con costo por página",
+      "ventas de snacks/bebidas",
+      "reportes de ingresos",
+      "control de turno del operador"
+    ],
+    "implicit_features": [
+      "reportes de caja",
+      "historial de uso de PCs",
+      "múltiples operadores",
+      "sistema de pagos en línea",
+      "notificaciones para clientes",
+      "integración con redes sociales",
+      "análisis de datos del uso del tiempo"
+    ],
+    "user_types": [
+      {
+        "name": "operador",
+        "description": "El usuario que utiliza el servicio de ciber café"
+      },
+      {
+        "name": "administrador",
+        "description": "El usuario responsable de gestionar el sistema y realizar reportes"
+      },
+      {
+        "name": "cliente",
+        "description": "El usuario que solicita servicios de ciber café"
+      }
+    ],
+    "suggested_integrations": [
+      "servicio de pagos en línea como PayPal o Stripe",
+      "integración con redes sociales para promociones y notificaciones",
+      "análisis de datos del uso del tiempo para mejorar la experiencia del cliente"
+    ],
+    "complexity": "medium",
+    "estimated_screens": 8,
+    "estimated_modules": 6,
+    "key_questions": [
+      {
+        "question": "¿Cuántas PCs o puestos de trabajo se necesitan?",
+        "answer": ""
+      },
+      {
+        "question": "Necesita reportes para contabilidad?",
+        "answer": ""
+      },
+      {
+        "question": "¿Necesita integración con redes sociales?",
+        "answer": ""
+      }
+    ],
+    "pnpm_relevant": true,
+    "optimization_notes": "Se inferió que el negocio requiere un sistema integral para gestionar el uso del tiempo, cobro y reportes de contabilidad. Se agregaron características implícitas como reportes de caja y análisis de datos del uso del tiempo para mejorar la experiencia del cliente."
+  },
+  "_checkpoint": {
+    "saved_at": 1774389043,
+    "project_dir": ""
+  },
+  "domain_context": {
+    "domain": "ciber",
+    "description": "Un negocio de ciber café ofrece servicios de seguridad y protección de la información a individuos y empresas, proporcionando soluciones personalizadas para prevenir amenazas cibernéticas y proteger sus activos digitales.",
+    "typical_services": [
+      "Monitoreo de seguridad",
+      "Análisis de vulnerabilidades",
+      "Protección contra malware",
+      "Asistencia técnica en emergencia",
+      "Consultoría de seguridad"
+    ],
+    "typical_users": [
+      "Empresas pequeñas y medianas",
+      "Individuos con activos digitales importantes",
+      "Empresas que requieren protección de datos sensibles"
+    ],
+    "key_features": [
+      "Automatización de tareas de seguridad",
+      "Monitoreo en tiempo real de la red",
+      "Protección contra ataques de phishing",
+      "Análisis de logs para identificar patrones de seguridad",
+      "Asistencia técnica remota"
+    ],
+    "mobile_needed": true,
+    "mobile_reason": "Para que los clientes puedan acceder a sus información y servicios de manera rápida y segura, tanto en línea como fuera de la oficina.",
+    "recommended_stack": {
+      "backend": "FastAPI o Django REST",
+      "frontend": "Next.js 15 + TypeScript",
+      "database": "PostgreSQL",
+      "auth": "Supabase Auth o JWT",
+      "mobile": "PWA o React Native (si aplica)",
+      "deploy": "Docker Compose"
+    },
+    "competitors_reference": [
+      "Cybersecurity firmas como Kaspersky, Norton",
+      "Empresas de seguridad como IBM Security"
+    ],
+    "security_requirements": [
+      "Cumplimiento con la normativa GDPR",
+      "Protección contra ataques de phishing",
+      "Monitoreo en tiempo real de la red"
+    ],
+    "regulatory_notes": "Cumplimiento con la normativa GDPR y otras regulaciones de protección de datos",
+    "raw_research": [
+      {
+        "query": "offline",
+        "title": "LLM knowledge",
+        "snippet": "Researching ciber from training data.",
+        "url": ""
+      }
+    ]
+  },
+  "domain_patterns": "\n# PATRONES APRENDIDOS PARA DOMINIO 'CIBER':\n## SIEMPRE necesario en este tipo de negocio:\n  ✅ Control de tiempo por PC con contador visual en pantalla (confianza: 80%)\n  ✅ Cobro por hora con fracciones de 15/30 minutos (confianza: 80%)\n  ✅ Control de impresiones con costo por página (B/N y color) (confianza: 80%)\n  ✅ Caja con apertura/cierre de turno y reporte del día (confianza: 80%)\n## FRECUENTEMENTE necesario:\n  📋 Venta de snacks y bebidas integrada a la caja\n  📋 Bloqueo remoto de PC desde el panel del operador\n## TIPS del dominio:\n  💡 Los clientes de ciber café son principalmente jóvenes — UI simple y visual\n  💡 Necesitan reportes por turno para cuadrar caja, no solo diario"
+}

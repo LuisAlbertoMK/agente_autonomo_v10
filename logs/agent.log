@@ -1,0 +1,386 @@
+2026-03-24 14:43:34,466 INFO 🖥️  IDE Monitor iniciado (intervalo 30s)
+2026-03-24 14:43:34,924 ERROR All search providers failed for: sistema software ciber funcionalidades requerimientos 2026. Last: None
+2026-03-24 14:43:34,931 WARNING [ollama] failed: HTTP Error 404: Not Found
+2026-03-24 14:43:34,932 WARNING Optimizer LLM failed: All providers failed or unavailable. Check your .env file. — using expanded input
+2026-03-24 14:43:34,935 INFO 🔎 Investigando dominio: ciber
+2026-03-24 14:43:35,163 ERROR All search providers failed for: ciber servicios que ofrece 2026. Last: None
+2026-03-24 14:43:35,418 ERROR All search providers failed for: ciber software gestión qué necesita sistema web. Last: None
+2026-03-24 14:43:35,661 ERROR All search providers failed for: ciber app móvil clientes necesidades. Last: None
+2026-03-24 14:43:35,918 ERROR All search providers failed for: ciber seguridad datos regulaciones privacidad. Last: None
+2026-03-24 14:43:36,143 ERROR All search providers failed for: mejores prácticas desarrollo web ciber stack tecnológico. Last: None
+2026-03-24 14:43:36,143 INFO No web results — using LLM knowledge only
+2026-03-24 14:43:36,146 WARNING LLM synthesis failed: All providers failed or unavailable. Check your .env file.. Using defaults.
+2026-03-24 14:43:36,147 INFO Research saved: /media/mk/MK/agente_autonomo_v10/states/research_ciber.json
+2026-03-24 14:43:36,163 INFO 🏗️  Decidiendo arquitectura para: ciber café
+2026-03-24 14:43:36,166 WARNING LLM refinement failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,743 INFO Using parallel orchestrator for 21 components
+2026-03-24 14:43:44,756 ERROR Failed to generate database/schema.sql: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,770 ERROR Failed to generate backend/main.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,775 ERROR Failed to generate backend/models.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,780 ERROR Failed to generate backend/config.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,785 ERROR Failed to generate backend/routes/auth.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,790 ERROR Failed to generate backend/routes/products.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,794 ERROR Failed to generate backend/routes/orders.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,798 ERROR Failed to generate backend/routes/payments.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,802 ERROR Failed to generate backend/routes/admin.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,806 ERROR Failed to generate backend/Dockerfile: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,809 ERROR Failed to generate backend/requirements.txt: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,812 ERROR Failed to generate frontend/package.json: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,816 ERROR Failed to generate frontend/pnpm-lock.yaml: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,819 ERROR Failed to generate frontend/src/app/page.tsx: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,822 ERROR Failed to generate frontend/src/app/admin/page.tsx: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,825 ERROR Failed to generate frontend/src/app/checkout/page.tsx: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,828 ERROR Failed to generate frontend/Dockerfile: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,831 ERROR Failed to generate docker-compose.yml: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,834 ERROR Failed to generate .env.example: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,838 ERROR Failed to generate .gitignore: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,841 ERROR Failed to generate README.md: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:44,930 INFO 🔍 Auditando: /media/mk/MK/agente_autonomo_v10/outputs/ciber_cafe
+2026-03-24 14:43:44,938 INFO 📊 Score: 19/100 — NO_CUMPLE
+2026-03-24 14:43:44,941 INFO 🔍 Auditando: /media/mk/MK/agente_autonomo_v10/outputs/ciber_cafe
+2026-03-24 14:43:44,941 INFO 📊 Score: 24/100 — NO_CUMPLE
+2026-03-24 14:43:45,401 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,404 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,408 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,410 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,413 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,415 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,417 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,421 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,423 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,426 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,428 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,431 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,434 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,437 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,439 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,442 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,445 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,447 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,450 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,453 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,455 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,458 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,460 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,463 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,466 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,468 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,471 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,473 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,475 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,478 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,480 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,482 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,485 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,488 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,490 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,493 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,496 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,498 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,501 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,504 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,507 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,509 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,512 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,514 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,516 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,519 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,521 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,525 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,528 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,531 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,534 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,537 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,540 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,543 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,546 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,548 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,551 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,554 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,557 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,560 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,563 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,565 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,568 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,571 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,574 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,577 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,579 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,582 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,585 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,588 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,593 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,596 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,599 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,602 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,605 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,608 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,611 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,614 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,616 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,619 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,622 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,624 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,627 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,630 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,632 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,635 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,638 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,641 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,643 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,646 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,648 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,651 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,654 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,657 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,659 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,662 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,665 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,667 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,670 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,672 WARNING Fix proposal failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 14:43:45,680 INFO Code review saved: /media/mk/MK/agente_autonomo_v10/outputs/ciber_cafe/CODE_REVIEW.md
+2026-03-24 14:43:45,756 INFO [AgentFeedback] [medium] criteria_c1: [ciber_cafe] Estructura del proyecto: Falta estructura básica del proyecto
+2026-03-24 14:43:45,757 INFO [AgentFeedback] [medium] criteria_c1: [ciber_cafe] Estructura del proyecto: Sin separación de rutas/controladores
+2026-03-24 14:43:45,757 INFO [AgentFeedback] [medium] criteria_c1: [ciber_cafe] Estructura del proyecto: Sin capa de modelos separada
+2026-03-24 14:43:45,757 INFO [AgentFeedback] [medium] criteria_c2: [ciber_cafe] Gestión de dependencias: Sin requirements.txt o package.json
+2026-03-24 14:43:45,758 INFO [AgentFeedback] [medium] criteria_c3: [ciber_cafe] Variables de entorno: Sin .env.example
+2026-03-24 14:43:45,758 INFO [AgentFeedback] [medium] criteria_c3: [ciber_cafe] Variables de entorno: Sin .gitignore (secrets pueden commitearse)
+2026-03-24 14:43:45,759 INFO [AgentFeedback] [medium] criteria_c3: [ciber_cafe] Variables de entorno: El código NO usa os.getenv() o equivalente
+2026-03-24 14:43:45,759 INFO [AgentFeedback] [high] criteria_c4: [ciber_cafe] Manejo de errores y reintentos: Cero bloques try/except en código c
+2026-03-24 14:43:45,759 INFO [AgentFeedback] [high] criteria_c4: [ciber_cafe] Manejo de errores y reintentos: Sin lógica de retry para llamadas e
+2026-03-24 14:43:45,760 INFO [AgentFeedback] [high] criteria_c4: [ciber_cafe] Manejo de errores y reintentos: Sin timeouts definidos en llamadas 
+2026-03-24 14:43:45,760 INFO [AgentFeedback] [medium] criteria_c5: [ciber_cafe] Logging estructurado: Sin logging de ningún tipo
+2026-03-24 14:43:45,761 INFO [AgentFeedback] [high] criteria_c6: [ciber_cafe] Patrones de agente IA: Sin system prompt definido
+2026-03-24 14:43:45,761 INFO [AgentFeedback] [high] criteria_c6: [ciber_cafe] Patrones de agente IA: Sin gestión de context window (historial pue
+2026-03-24 14:43:45,762 INFO [AgentFeedback] [high] criteria_c6: [ciber_cafe] Patrones de agente IA: Prompts hardcodeados en el código
+2026-03-24 14:43:45,762 INFO [AgentFeedback] [medium] criteria_c9: [ciber_cafe] Testing: Sin directorio tests/
+2026-03-24 14:43:45,763 INFO [AgentFeedback] [medium] criteria_c9: [ciber_cafe] Testing: Sin archivos de test
+2026-03-24 14:43:45,763 INFO [AgentFeedback] [medium] criteria_c10: [ciber_cafe] Documentación: Sin .env.example
+2026-03-24 14:43:45,764 INFO [AgentFeedback] [medium] test_quality: [ciber_cafe] No test files found in project
+2026-03-24 14:43:45,765 INFO [AgentFeedback] [medium] general_quality: [ciber_cafe] No docker-compose.yml found
+2026-03-24 14:43:58,028 INFO Use pytorch device_name: cpu
+2026-03-24 14:43:58,028 INFO Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-03-24 14:43:58,262 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:43:58,263 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-03-24 14:43:58,276 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-03-24 14:43:58,296 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-03-24 14:43:58,388 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:43:58,404 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-03-24 14:43:58,492 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-03-24 14:43:58,578 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:43:58,593 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-03-24 14:43:58,678 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:43:58,693 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-03-24 14:43:58,709 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-03-24 14:43:58,794 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:43:58,807 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-03-24 14:43:58,894 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:43:58,909 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-03-24 14:43:58,930 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-03-24 14:43:59,016 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-03-24 14:43:59,162 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:43:59,182 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-03-24 14:43:59,196 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-03-24 14:43:59,398 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-24 14:43:59,496 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/xet-read-token/c9745ed1d9f207416be6d2e6f8de32d1f16199bf "HTTP/1.1 200 OK"
+2026-03-24 14:44:03,577 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:44:03,616 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-03-24 14:44:03,727 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:44:03,757 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-03-24 14:44:03,797 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-03-24 14:44:03,917 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-03-24 14:44:04,017 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-03-24 14:44:04,117 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:44:04,147 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/vocab.txt "HTTP/1.1 200 OK"
+2026-03-24 14:44:04,169 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/vocab.txt "HTTP/1.1 200 OK"
+2026-03-24 14:44:04,347 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:44:04,377 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer.json "HTTP/1.1 200 OK"
+2026-03-24 14:44:04,394 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer.json "HTTP/1.1 200 OK"
+2026-03-24 14:44:04,557 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-03-24 14:44:04,657 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:44:04,697 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-03-24 14:44:04,730 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-03-24 14:44:04,827 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-03-24 14:44:05,097 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-24 14:44:05,131 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-03-24 14:44:05,157 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-03-24 14:44:05,266 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-03-24 14:44:05,379 WARNING [DRIFT] ciber_cafe: ⚠️ Drift detectado (similitud: 0.23 < 0.55). El proyecto generado puede no cumplir el brief original. Revisar manualmente antes de entregar al cliente.
+Features faltantes: Panel de administración, Reportes de ingresos, Gestión de usuarios, Historial de operaciones
+2026-03-24 14:44:05,583 INFO Version 1.0 committed: 615fe77
+2026-03-24 15:05:56,380 INFO [Ollama] Auto-detected model: qwen2.5-coder:7b
+2026-03-24 15:05:56,411 INFO 🖥️  IDE Monitor iniciado (intervalo 30s)
+2026-03-24 15:05:56,708 ERROR All search providers failed for: sistema software ciber funcionalidades requerimientos 2026. Last: None
+2026-03-24 15:06:57,129 WARNING ⏸️  AGENTE PAUSADO: RAM libre: 3.3GB — IDE activo: windsurf, windsurf, chrome-sandbox, windsurf, windsurf, chrome_crashpad_handler, windsurf, exe, windsurf, exe, exe, exe, exe, windsurf, bash, bash, language_server_linux_x64, bash, windsurf, bash, bash, bash, bash, bash, exe
+2026-03-24 15:07:56,812 WARNING [ollama] failed: timed out
+2026-03-24 15:07:56,812 WARNING Optimizer LLM failed: All providers failed or unavailable. Check your .env file. — using expanded input
+2026-03-24 15:07:56,959 INFO 🔎 Investigando dominio: ciber
+2026-03-24 15:07:57,244 ERROR All search providers failed for: ciber servicios que ofrece 2026. Last: None
+2026-03-24 15:07:57,479 ERROR All search providers failed for: ciber software gestión qué necesita sistema web. Last: None
+2026-03-24 15:07:57,726 ERROR All search providers failed for: ciber app móvil clientes necesidades. Last: None
+2026-03-24 15:07:57,965 ERROR All search providers failed for: ciber seguridad datos regulaciones privacidad. Last: None
+2026-03-24 15:07:58,201 ERROR All search providers failed for: mejores prácticas desarrollo web ciber stack tecnológico. Last: None
+2026-03-24 15:07:58,201 INFO No web results — using LLM knowledge only
+2026-03-24 15:07:58,210 WARNING LLM synthesis failed: All providers failed or unavailable. Check your .env file.. Using defaults.
+2026-03-24 15:07:58,211 INFO Research saved: /media/mk/MK/agente_autonomo_v10/states/research_ciber.json
+2026-03-24 15:07:58,227 INFO 🏗️  Decidiendo arquitectura para: ciber café
+2026-03-24 15:07:58,233 WARNING LLM refinement failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:09:48,555 INFO [CHECKPOINT] Estado guardado exitosamente
+2026-03-24 15:17:55,772 INFO [Ollama] Auto-detected model: qwen2.5-coder:7b
+2026-03-24 15:18:13,591 INFO [Ollama] Auto-detected model: qwen2.5-coder:7b
+2026-03-24 15:18:13,865 ERROR All search providers failed for: sistema software ciber funcionalidades requerimientos 2026. Last: None
+2026-03-24 15:18:13,944 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:18:14,269 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:20:14,373 WARNING [ollama] failed: timed out
+2026-03-24 15:20:15,274 WARNING [openai] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:20:15,274 WARNING Optimizer LLM failed: All providers failed or unavailable. Check your .env file. — using expanded input
+2026-03-24 15:20:15,436 INFO 🔎 Investigando dominio: ciber
+2026-03-24 15:20:15,703 ERROR All search providers failed for: ciber servicios que ofrece 2026. Last: None
+2026-03-24 15:20:15,936 ERROR All search providers failed for: ciber software gestión qué necesita sistema web. Last: None
+2026-03-24 15:20:16,179 ERROR All search providers failed for: ciber app móvil clientes necesidades. Last: None
+2026-03-24 15:20:16,424 ERROR All search providers failed for: ciber seguridad datos regulaciones privacidad. Last: None
+2026-03-24 15:20:16,681 ERROR All search providers failed for: mejores prácticas desarrollo web ciber stack tecnológico. Last: None
+2026-03-24 15:20:16,682 INFO No web results — using LLM knowledge only
+2026-03-24 15:20:16,760 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:20:17,117 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:20:17,117 WARNING LLM synthesis failed: All providers failed or unavailable. Check your .env file.. Using defaults.
+2026-03-24 15:20:17,118 INFO Research saved: /media/mk/MK/agente_autonomo_v10/states/research_ciber.json
+2026-03-24 15:20:17,134 INFO 🏗️  Decidiendo arquitectura para: ciber café
+2026-03-24 15:20:17,141 WARNING LLM refinement failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:20:36,817 INFO Using parallel orchestrator for 21 components
+2026-03-24 15:20:36,837 WARNING [1/3] Failed to generate database/schema.sql: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:20:36,837 INFO   Retrying in 2s...
+2026-03-24 15:20:38,842 WARNING [2/3] Failed to generate database/schema.sql: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:20:38,843 INFO   Retrying in 4s...
+2026-03-24 15:20:42,849 WARNING [3/3] Failed to generate database/schema.sql: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:20:42,849 ERROR ❌ All 3 attempts failed for database/schema.sql
+2026-03-24 15:20:42,865 WARNING [1/3] Failed to generate backend/main.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:20:42,866 INFO   Retrying in 2s...
+2026-03-24 15:21:55,689 INFO [CHECKPOINT] Estado guardado exitosamente
+2026-03-24 15:23:21,014 INFO [Ollama] Auto-detected model: qwen2.5-coder:7b
+2026-03-24 15:23:21,397 ERROR All search providers failed for: sistema software ciber funcionalidades requerimientos 2026. Last: None
+2026-03-24 15:23:21,484 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:23:21,864 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:25:21,967 WARNING [ollama] failed: timed out
+2026-03-24 15:25:22,777 WARNING [openai] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:25:22,784 WARNING Optimizer LLM failed: All providers failed or unavailable. Check your .env file. — using expanded input
+2026-03-24 15:25:22,812 INFO 🔎 Investigando dominio: ciber
+2026-03-24 15:25:23,115 ERROR All search providers failed for: ciber servicios que ofrece 2026. Last: None
+2026-03-24 15:25:23,397 ERROR All search providers failed for: ciber software gestión qué necesita sistema web. Last: None
+2026-03-24 15:25:23,733 ERROR All search providers failed for: ciber app móvil clientes necesidades. Last: None
+2026-03-24 15:25:24,034 ERROR All search providers failed for: ciber seguridad datos regulaciones privacidad. Last: None
+2026-03-24 15:25:24,304 ERROR All search providers failed for: mejores prácticas desarrollo web ciber stack tecnológico. Last: None
+2026-03-24 15:25:24,307 INFO No web results — using LLM knowledge only
+2026-03-24 15:25:24,373 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:25:24,825 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:25:24,826 WARNING LLM synthesis failed: All providers failed or unavailable. Check your .env file.. Using defaults.
+2026-03-24 15:25:24,827 INFO Research saved: /media/mk/MK/agente_autonomo_v10/states/research_ciber.json
+2026-03-24 15:25:24,843 INFO 🏗️  Decidiendo arquitectura para: ciber café
+2026-03-24 15:25:24,853 WARNING LLM refinement failed: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:25:28,316 INFO [PM] All cooldowns and circuit breakers reset
+2026-03-24 15:25:28,368 INFO Using parallel orchestrator for 21 components
+2026-03-24 15:25:28,467 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:25:28,818 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:25:29,637 WARNING [openai] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:27:29,740 WARNING [ollama] failed: timed out
+2026-03-24 15:27:29,740 WARNING [1/3] Failed to generate database/schema.sql: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:29,740 INFO   Retrying in 2s...
+2026-03-24 15:27:31,808 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:27:32,106 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:27:32,962 WARNING [openai] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:27:32,963 WARNING [2/3] Failed to generate database/schema.sql: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:32,963 INFO   Retrying in 4s...
+2026-03-24 15:27:36,966 WARNING [3/3] Failed to generate database/schema.sql: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:36,967 ERROR ❌ All 3 attempts failed for database/schema.sql
+2026-03-24 15:27:37,120 WARNING [1/3] Failed to generate backend/main.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:37,120 INFO   Retrying in 2s...
+2026-03-24 15:27:39,124 WARNING [2/3] Failed to generate backend/main.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:39,124 INFO   Retrying in 4s...
+2026-03-24 15:27:43,127 WARNING [3/3] Failed to generate backend/main.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:43,127 ERROR ❌ All 3 attempts failed for backend/main.py
+2026-03-24 15:27:43,131 WARNING [1/3] Failed to generate backend/models.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:43,132 INFO   Retrying in 2s...
+2026-03-24 15:27:45,135 WARNING [2/3] Failed to generate backend/models.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:45,136 INFO   Retrying in 4s...
+2026-03-24 15:27:49,139 WARNING [3/3] Failed to generate backend/models.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:49,139 ERROR ❌ All 3 attempts failed for backend/models.py
+2026-03-24 15:27:49,143 WARNING [1/3] Failed to generate backend/config.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:49,144 INFO   Retrying in 2s...
+2026-03-24 15:27:51,147 WARNING [2/3] Failed to generate backend/config.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:51,147 INFO   Retrying in 4s...
+2026-03-24 15:27:55,149 WARNING [3/3] Failed to generate backend/config.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:55,150 ERROR ❌ All 3 attempts failed for backend/config.py
+2026-03-24 15:27:55,155 WARNING [1/3] Failed to generate backend/routes/auth.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:55,156 INFO   Retrying in 2s...
+2026-03-24 15:27:57,158 WARNING [2/3] Failed to generate backend/routes/auth.py: All providers failed or unavailable. Check your .env file.
+2026-03-24 15:27:57,158 INFO   Retrying in 4s...
+2026-03-24 15:29:28,096 INFO [CHECKPOINT] Estado guardado exitosamente
+2026-03-24 15:33:56,330 INFO [Ollama] Auto-detected model: qwen2.5-coder:7b
+2026-03-24 15:33:56,657 ERROR All search providers failed for: sistema software ciber funcionalidades requerimientos 2026. Last: None
+2026-03-24 15:33:56,730 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:33:57,047 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:35:57,143 WARNING [ollama] failed: timed out
+2026-03-24 15:35:57,546 WARNING [openai] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:35:57,547 WARNING Optimizer LLM failed: All providers failed or unavailable. Check your .env file. — using expanded input
+2026-03-24 15:35:57,557 INFO 🔎 Investigando dominio: ciber
+2026-03-24 15:35:57,840 ERROR All search providers failed for: ciber servicios que ofrece 2026. Last: None
+2026-03-24 15:35:58,084 ERROR All search providers failed for: ciber software gestión qué necesita sistema web. Last: None
+2026-03-24 15:35:58,334 ERROR All search providers failed for: ciber app móvil clientes necesidades. Last: None
+2026-03-24 15:35:58,578 ERROR All search providers failed for: ciber seguridad datos regulaciones privacidad. Last: None
+2026-03-24 15:35:58,814 ERROR All search providers failed for: mejores prácticas desarrollo web ciber stack tecnológico. Last: None
+2026-03-24 15:35:58,815 INFO No web results — using LLM knowledge only
+2026-03-24 15:35:58,873 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:35:59,287 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:37:59,390 WARNING [ollama] failed: timed out
+2026-03-24 15:38:00,426 WARNING [openai] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:38:00,429 WARNING LLM synthesis failed: All providers failed or unavailable. Check your .env file.. Using defaults.
+2026-03-24 15:38:00,430 INFO Research saved: /media/mk/MK/agente_autonomo_v10/states/research_ciber.json
+2026-03-24 15:38:00,467 INFO 🏗️  Decidiendo arquitectura para: ciber café
+2026-03-24 15:38:00,680 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:38:00,685 WARNING [CB] groq → OPEN por 120s (3 fallos consecutivos)
+2026-03-24 15:38:01,156 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:38:01,157 WARNING [CB] gemini → OPEN por 120s (3 fallos consecutivos)
+2026-03-24 15:39:14,211 INFO [CHECKPOINT] Estado guardado exitosamente
+2026-03-24 15:44:21,016 ERROR All search providers failed for: sistema software ciber funcionalidades requerimientos 2026. Last: None
+2026-03-24 15:44:21,086 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:44:21,414 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:49:21,516 WARNING [ollama] failed: timed out
+2026-03-24 15:49:22,341 WARNING [openai] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:49:22,342 WARNING Optimizer LLM failed: All providers failed or unavailable. Check your .env file. — using expanded input
+2026-03-24 15:49:22,345 INFO 🔎 Investigando dominio: ciber
+2026-03-24 15:49:22,643 ERROR All search providers failed for: ciber servicios que ofrece 2026. Last: None
+2026-03-24 15:49:22,866 ERROR All search providers failed for: ciber software gestión qué necesita sistema web. Last: None
+2026-03-24 15:49:23,098 ERROR All search providers failed for: ciber app móvil clientes necesidades. Last: None
+2026-03-24 15:49:23,329 ERROR All search providers failed for: ciber seguridad datos regulaciones privacidad. Last: None
+2026-03-24 15:49:23,582 ERROR All search providers failed for: mejores prácticas desarrollo web ciber stack tecnológico. Last: None
+2026-03-24 15:49:23,583 INFO No web results — using LLM knowledge only
+2026-03-24 15:49:23,653 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 15:49:24,082 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 15:50:43,246 INFO [CHECKPOINT] Estado guardado exitosamente
+2026-03-24 16:02:14,851 INFO 🖥️  IDE Monitor iniciado (intervalo 30s)
+2026-03-24 16:02:15,164 ERROR All search providers failed for: sistema software ciber funcionalidades requerimientos 2026. Last: None
+2026-03-24 16:02:15,228 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 16:02:15,606 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 16:04:32,628 INFO 🔎 Investigando dominio: ciber
+2026-03-24 16:04:32,868 ERROR All search providers failed for: ciber servicios que ofrece 2026. Last: None
+2026-03-24 16:04:33,114 ERROR All search providers failed for: ciber software gestión qué necesita sistema web. Last: None
+2026-03-24 16:04:33,352 ERROR All search providers failed for: ciber app móvil clientes necesidades. Last: None
+2026-03-24 16:04:33,585 ERROR All search providers failed for: ciber seguridad datos regulaciones privacidad. Last: None
+2026-03-24 16:04:33,805 ERROR All search providers failed for: mejores prácticas desarrollo web ciber stack tecnológico. Last: None
+2026-03-24 16:04:33,805 INFO No web results — using LLM knowledge only
+2026-03-24 16:04:33,866 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 16:04:34,266 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 16:06:07,146 INFO Research saved: /media/mk/MK/agente_autonomo_v10/states/research_ciber.json
+2026-03-24 16:11:49,068 INFO 🏗️  Decidiendo arquitectura para: ciber café
+2026-03-24 16:11:49,147 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 16:11:49,147 WARNING [CB] groq → OPEN por 600s (3 fallos consecutivos)
+2026-03-24 16:11:49,487 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 16:11:49,487 WARNING [CB] gemini → OPEN por 600s (3 fallos consecutivos)
+2026-03-24 16:26:19,198 INFO 🖥️  IDE Monitor iniciado (intervalo 30s)
+2026-03-24 16:26:19,532 ERROR All search providers failed for: sistema software ciber funcionalidades requerimientos 2026. Last: None
+2026-03-24 16:26:19,612 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 16:26:19,991 WARNING [gemini] failed: HTTP Error 429: Too Many Requests
+2026-03-24 16:30:11,468 INFO 🏗️  Decidiendo arquitectura para: ciber café
+2026-03-24 16:30:11,529 WARNING [groq] failed: HTTP Error 403: Forbidden
+2026-03-24 16:30:11,883 WARNING [gemini] failed: HTTP Error 429: Too Many Requests

@@ -1,0 +1,51 @@
+{
+  "domain": "ciber",
+  "description": "Un negocio de ciber café ofrece servicios de seguridad y protección de la información a individuos y empresas, proporcionando soluciones personalizadas para prevenir amenazas cibernéticas y proteger sus activos digitales.",
+  "typical_services": [
+    "Monitoreo de seguridad",
+    "Análisis de vulnerabilidades",
+    "Protección contra malware",
+    "Asistencia técnica en emergencia",
+    "Consultoría de seguridad"
+  ],
+  "typical_users": [
+    "Empresas pequeñas y medianas",
+    "Individuos con activos digitales importantes",
+    "Empresas que requieren protección de datos sensibles"
+  ],
+  "key_features": [
+    "Automatización de tareas de seguridad",
+    "Monitoreo en tiempo real de la red",
+    "Protección contra ataques de phishing",
+    "Análisis de logs para identificar patrones de seguridad",
+    "Asistencia técnica remota"
+  ],
+  "mobile_needed": true,
+  "mobile_reason": "Para que los clientes puedan acceder a sus información y servicios de manera rápida y segura, tanto en línea como fuera de la oficina.",
+  "recommended_stack": {
+    "backend": "FastAPI o Django REST",
+    "frontend": "Next.js 15 + TypeScript",
+    "database": "PostgreSQL",
+    "auth": "Supabase Auth o JWT",
+    "mobile": "PWA o React Native (si aplica)",
+    "deploy": "Docker Compose"
+  },
+  "competitors_reference": [
+    "Cybersecurity firmas como Kaspersky, Norton",
+    "Empresas de seguridad como IBM Security"
+  ],
+  "security_requirements": [
+    "Cumplimiento con la normativa GDPR",
+    "Protección contra ataques de phishing",
+    "Monitoreo en tiempo real de la red"
+  ],
+  "regulatory_notes": "Cumplimiento con la normativa GDPR y otras regulaciones de protección de datos",
+  "raw_research": [
+    {
+      "query": "offline",
+      "title": "LLM knowledge",
+      "snippet": "Researching ciber from training data.",
+      "url": ""
+    }
+  ]
+}

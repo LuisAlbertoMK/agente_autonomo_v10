@@ -1,0 +1,13 @@
+{
+  "disabled_services": [
+    "avahi-daemon.service",
+    "cups.service",
+    "ModemManager.service",
+    "apport.service",
+    "speech-dispatcher.service",
+    "bluetooth.service",
+    "speech-dispatcher.service"
+  ],
+  "sysctl_applied": [],
+  "applied_at": 1774386759
+}

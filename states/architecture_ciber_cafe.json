@@ -1,0 +1,72 @@
+{
+  "project_type": "saas_completo",
+  "stack": {
+    "backend": "FastAPI o Django REST",
+    "frontend": "Next.js 15 + TypeScript",
+    "database": "PostgreSQL",
+    "auth": "Supabase Auth o JWT",
+    "deploy": "Docker Compose",
+    "package_manager": "pnpm (87% menos disco vs npm)",
+    "mobile": "PWA o React Native (si aplica)"
+  },
+  "components": [
+    "database/schema.sql",
+    "backend/main.py",
+    "backend/models.py",
+    "backend/config.py",
+    "backend/routes/auth.py",
+    "backend/routes/products.py",
+    "backend/routes/orders.py",
+    "backend/routes/payments.py",
+    "backend/routes/admin.py",
+    "backend/Dockerfile",
+    "backend/requirements.txt",
+    "frontend/package.json",
+    "frontend/pnpm-lock.yaml",
+    "frontend/src/app/page.tsx",
+    "frontend/src/app/admin/page.tsx",
+    "frontend/src/app/checkout/page.tsx",
+    "frontend/Dockerfile",
+    "docker-compose.yml",
+    ".env.example",
+    ".gitignore",
+    "README.md"
+  ],
+  "needs_mobile": true,
+  "mobile_type": "pwa",
+  "mobile_components": [
+    "frontend/public/manifest.json",
+    "frontend/public/sw.js",
+    "frontend/src/app/mobile/page.tsx"
+  ],
+  "database_schema_notes": {
+    "tabla_usuarios": [
+      "id",
+      "nombre",
+      "email",
+      "password"
+    ],
+    "tabla_servicios": [
+      "id",
+      "tipo_de_servicio",
+      "descripcion"
+    ],
+    "tabla_compras": [
+      "id",
+      "fecha",
+      "monto"
+    ]
+  },
+  "security_plan": [
+    "Implementar autenticación y autorización de usuarios",
+    "Utilizar criptografía para proteger datos sensibles",
+    "Realizar auditorías de seguridad periódicas"
+  ],
+  "estimated_complexity": "medium",
+  "estimated_hours": {
+    "desarrollo_de_base_de_datos": 100,
+    "desarrollo_de_aplicacion_web": 500,
+    "integraciones_con_whatsApp": 50
+  },
+  "rationale": "El proyecto de SaaS completo requiere una base de datos bien estructurada para almacenar información de usuarios y servicios. La seguridad es fundamental en este tipo de proyectos, por lo que se implementarán medidas de autenticación y autorización de usuarios, criptografía para proteger datos sensibles y auditorías de seguridad periódicas. El desarrollo de la aplicación web y las integraciones con WhatsApp requieren un tiempo significativo debido a la complejidad del proyecto."
+}

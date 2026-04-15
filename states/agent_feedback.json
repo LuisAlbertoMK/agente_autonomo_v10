@@ -1,0 +1,192 @@
+[
+  {
+    "source": "auditor",
+    "category": "criteria_c1",
+    "message": "[ciber_cafe] Estructura del proyecto: Falta estructura b\u00e1sica del proyecto",
+    "suggestion": "Reforzar instrucci\u00f3n para Estructura del proyecto en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c1",
+    "message": "[ciber_cafe] Estructura del proyecto: Sin separaci\u00f3n de rutas/controladores",
+    "suggestion": "Reforzar instrucci\u00f3n para Estructura del proyecto en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c1",
+    "message": "[ciber_cafe] Estructura del proyecto: Sin capa de modelos separada",
+    "suggestion": "Reforzar instrucci\u00f3n para Estructura del proyecto en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c2",
+    "message": "[ciber_cafe] Gesti\u00f3n de dependencias: Sin requirements.txt o package.json",
+    "suggestion": "Reforzar instrucci\u00f3n para Gesti\u00f3n de dependencias en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c3",
+    "message": "[ciber_cafe] Variables de entorno: Sin .env.example",
+    "suggestion": "Reforzar instrucci\u00f3n para Variables de entorno en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c3",
+    "message": "[ciber_cafe] Variables de entorno: Sin .gitignore (secrets pueden commitearse)",
+    "suggestion": "Reforzar instrucci\u00f3n para Variables de entorno en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c3",
+    "message": "[ciber_cafe] Variables de entorno: El c\u00f3digo NO usa os.getenv() o equivalente",
+    "suggestion": "Reforzar instrucci\u00f3n para Variables de entorno en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c4",
+    "message": "[ciber_cafe] Manejo de errores y reintentos: Cero bloques try/except en c\u00f3digo cr\u00edtico",
+    "suggestion": "Reforzar instrucci\u00f3n para Manejo de errores y reintentos en system prompt del generador",
+    "severity": "high",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c4",
+    "message": "[ciber_cafe] Manejo de errores y reintentos: Sin l\u00f3gica de retry para llamadas externas",
+    "suggestion": "Reforzar instrucci\u00f3n para Manejo de errores y reintentos en system prompt del generador",
+    "severity": "high",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c4",
+    "message": "[ciber_cafe] Manejo de errores y reintentos: Sin timeouts definidos en llamadas HTTP",
+    "suggestion": "Reforzar instrucci\u00f3n para Manejo de errores y reintentos en system prompt del generador",
+    "severity": "high",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c5",
+    "message": "[ciber_cafe] Logging estructurado: Sin logging de ning\u00fan tipo",
+    "suggestion": "Reforzar instrucci\u00f3n para Logging estructurado en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c6",
+    "message": "[ciber_cafe] Patrones de agente IA: Sin system prompt definido",
+    "suggestion": "Reforzar instrucci\u00f3n para Patrones de agente IA en system prompt del generador",
+    "severity": "high",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c6",
+    "message": "[ciber_cafe] Patrones de agente IA: Sin gesti\u00f3n de context window (historial puede crecer ilimitado)",
+    "suggestion": "Reforzar instrucci\u00f3n para Patrones de agente IA en system prompt del generador",
+    "severity": "high",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c6",
+    "message": "[ciber_cafe] Patrones de agente IA: Prompts hardcodeados en el c\u00f3digo",
+    "suggestion": "Reforzar instrucci\u00f3n para Patrones de agente IA en system prompt del generador",
+    "severity": "high",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c9",
+    "message": "[ciber_cafe] Testing: Sin directorio tests/",
+    "suggestion": "Reforzar instrucci\u00f3n para Testing en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c9",
+    "message": "[ciber_cafe] Testing: Sin archivos de test",
+    "suggestion": "Reforzar instrucci\u00f3n para Testing en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "auditor",
+    "category": "criteria_c10",
+    "message": "[ciber_cafe] Documentaci\u00f3n: Sin .env.example",
+    "suggestion": "Reforzar instrucci\u00f3n para Documentaci\u00f3n en system prompt del generador",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "test_runner",
+    "category": "test_quality",
+    "message": "[ciber_cafe] No test files found in project",
+    "suggestion": "Los tests generados fallan. Revisar skill de testing para generar tests m\u00e1s robustos.",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  },
+  {
+    "source": "test_runner",
+    "category": "general_quality",
+    "message": "[ciber_cafe] No docker-compose.yml found",
+    "suggestion": "Mejorar el template de docker-compose.yml en skills/devops/docker.md",
+    "severity": "medium",
+    "project_context": "ciber_cafe",
+    "timestamp": 1774385025,
+    "applied": false
+  }
+]

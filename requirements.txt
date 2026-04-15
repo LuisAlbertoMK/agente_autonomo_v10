@@ -1,0 +1,44 @@
+# ── Core LLM providers ──────────────────────────────────────────────────────
+anthropic>=0.40.0
+openai>=1.52.0
+groq>=0.11.0
+google-generativeai>=0.8.0
+
+# ── Web / API ────────────────────────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn>=0.32.0
+httpx>=0.27.0
+aiofiles>=24.1.0
+jinja2>=3.1.4
+requests>=2.32.0
+
+# ── Validación y configuración ───────────────────────────────────────────────
+pydantic>=2.9.0
+python-dotenv>=1.0.0
+
+# ── Resiliencia ──────────────────────────────────────────────────────────────
+tenacity>=9.0.0
+
+# ── Sistema / DevOps ─────────────────────────────────────────────────────────
+psutil>=6.0.0
+gitpython>=3.1.43
+
+# ── UI / CLI ─────────────────────────────────────────────────────────────────
+rich>=13.9.0
+
+# ── Testing ──────────────────────────────────────────────────────────────────
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
+
+# ── v10: Seguridad ───────────────────────────────────────────────────────────
+# secrets_vault.py — cifrado en keyring del OS (opcional, fallback a vault XOR)
+keyring>=25.0.0
+
+# ── v10: Memoria Semántica ───────────────────────────────────────────────────
+# semantic_memory.py + drift_detector.py — embeddings locales CPU (~80MB)
+# Instalar solo si quieres búsqueda semántica real (recomendado):
+# pip install sentence-transformers --break-system-packages
+sentence-transformers>=3.0.0
+
+# numpy requerido por sentence-transformers
+numpy>=1.26.0
